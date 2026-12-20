@@ -7,6 +7,9 @@ __pycache__/
 .venv/
 venv/
 env/
+.venv-check/
+.pytest_cache/
+node_modules/
 
 # Environment variables
 .env
@@ -23,6 +26,8 @@ Thumbs.db
 *.log
 
 # Database
+.company-brain/
+*.sqlite3-*
 *.db
 *.sqlite3
 
